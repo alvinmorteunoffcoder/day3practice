@@ -1,1 +1,1 @@
-console.log("Git training started!");
+console.log(" OMG Git training started!");
